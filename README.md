@@ -1,2 +1,2 @@
 # info
-LSI it(s) sx6w7so sx6sx1sx2 chol-mel LFVE²¹¹¹ 
+LSI it(s) sx6w7so sx6sx1sx2 chol-mel LFVE³³¹¹ 
